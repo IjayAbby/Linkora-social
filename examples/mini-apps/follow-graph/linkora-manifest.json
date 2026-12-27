@@ -1,0 +1,7 @@
+{
+  "name": "Follow Graph",
+  "version": "1.0.0",
+  "description": "Display followers and following for a connected Linkora account.",
+  "entryPoint": "index.html",
+  "permissions": ["social.getFollowers", "social.getFollowing"]
+}

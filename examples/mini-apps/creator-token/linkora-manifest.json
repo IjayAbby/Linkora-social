@@ -1,0 +1,7 @@
+{
+  "name": "Creator Token",
+  "version": "1.0.0",
+  "description": "View a creator token balance and tip with the creator token.",
+  "entryPoint": "index.html",
+  "permissions": ["profile.read", "wallet.read", "wallet.sign"]
+}

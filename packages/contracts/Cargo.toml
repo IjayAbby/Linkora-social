@@ -1,11 +1,16 @@
 [workspace]
 resolver = "2"
 members = [
-  "contracts/*",
+  "contracts/linkora-contracts",
+  "contracts/linkora-referral",
+  "contracts/token-factory",
+  "contracts/linkora-vesting",
+  "contracts/linkora-multicall",
+  "contracts/linkora-wasm-tests",
 ]
 
 [workspace.dependencies]
-soroban-sdk = "25"
+soroban-sdk = { version = "26", features = ["alloc"] }
 
 [profile.release]
 opt-level = "z"

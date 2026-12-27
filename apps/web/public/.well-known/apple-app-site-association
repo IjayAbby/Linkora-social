@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["YOUR_APPLE_TEAM_ID.social.linkora.app"],
+        "components": [
+          { "/": "/post/*", "comment": "Post detail links" },
+          { "/": "/profile/*", "comment": "Profile links" },
+          { "/": "/pool/*", "comment": "Pool links" },
+          { "/": "/dm/*", "comment": "Direct message links" }
+        ]
+      }
+    ]
+  }
+}

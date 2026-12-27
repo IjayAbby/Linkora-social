@@ -1,0 +1,7 @@
+{
+  "name": "Weekly Leaderboard",
+  "version": "1.0.0",
+  "description": "Top tippers for the current week from the Linkora analytics oracle.",
+  "entryPoint": "index.html",
+  "permissions": ["profile.read"]
+}
